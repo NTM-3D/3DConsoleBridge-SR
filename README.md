@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This project has moved to [3DConsoleBridge](https://github.com/NTM-3D/3DConsoleBridge).**
+> One program there now covers glasses-free displays, AR glasses and 3D TVs, with automatic 3D detection and custom capture card firmware. This repository is archived and no longer updated.
+
 # 3DConsoleBridge-SR
 
 3DConsoleBridge-SR is a project that lets you play native 3D console games (from PS3, PS4, Xbox 360, etc.) and outputs through LeiaSR weaving for compatible Leia displays.
